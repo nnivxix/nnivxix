@@ -19,3 +19,5 @@
 note:
 reference for icon emoji : http://xahlee.info/comp/unicode_emoticons.html
 --->
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=nnivxix&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
